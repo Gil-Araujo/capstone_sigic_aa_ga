@@ -7,7 +7,6 @@ editor: visual
 ## Projeto Grupo Ana Ferreira e Gil Araujo
 
 ```{r}
-#Intalação de pacotes
 install.packages("tidyverse")
 install.packages("tidymodels")
 library("tidyverse")
